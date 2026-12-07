@@ -23,3 +23,8 @@ module "eks"{
 module "lambda" {
   source = "./lambda"
 }
+module "lightsail" {
+  source = "./lightsail"
+  name = "Lightsail-Proud"
+  key_pair_name = "0mK4r"
+}
